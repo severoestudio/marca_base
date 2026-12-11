@@ -1,8 +1,9 @@
-// Severo Present — generado desde panel.html
+// Severo Present V.07
 window.PROYECTO = {
   "cliente": "Nueva Marca",
+  "urlBase": "https://severoestudio.github.io/nueva-marca/",
   "descriptor": "Descriptor de la marca",
-  "tipo": "Identidad de marca",
+  "tipo": "Propuestas de marca",
   "codigo": "01",
   "version": "Dos propuestas de identidad",
   "estudio": "Severo Estudio",
@@ -125,7 +126,41 @@ window.PROYECTO = {
         "Aplicación 04",
         "Aplicación 05",
         "Aplicación 06"
-      ]
+      ],
+      "modulos": [
+        {
+          "id": "modulo-03",
+          "tipo": "galeria",
+          "titulo": "Representaciones finales",
+          "texto": "",
+          "frase": "",
+          "ubicacion": "final",
+          "imagenes": [
+            {
+              "id": "imagen-01",
+              "nombre": "Mockup final"
+            }
+          ],
+          "siguienteImagen": 2
+        }
+      ],
+      "siguienteModulo": 4,
+      "esloganVisual": {
+        "activo": true,
+        "frase": "Tu marca. Tu historia.",
+        "texto": "Explica el significado de la frase.",
+        "imagenes": [
+          "Composición del eslogan"
+        ]
+      },
+      "recursosGraficos": {
+        "activo": true,
+        "texto": "Describe los elementos complementarios del universo visual.",
+        "imagenes": [
+          "Sistema gráfico 01",
+          "Sistema gráfico 02"
+        ]
+      }
     },
     {
       "nombre": "Propuesta 02",
@@ -189,8 +224,43 @@ window.PROYECTO = {
         "Aplicación 04",
         "Aplicación 05",
         "Aplicación 06"
-      ]
+      ],
+      "modulos": [
+        {
+          "id": "modulo-03",
+          "tipo": "galeria",
+          "titulo": "Representaciones finales",
+          "texto": "",
+          "frase": "",
+          "ubicacion": "final",
+          "imagenes": [
+            {
+              "id": "imagen-01",
+              "nombre": "Mockup final"
+            }
+          ],
+          "siguienteImagen": 2
+        }
+      ],
+      "siguienteModulo": 4,
+      "esloganVisual": {
+        "activo": true,
+        "frase": "Tu marca. Tu historia.",
+        "texto": "Explica el significado de la frase.",
+        "imagenes": [
+          "Composición del eslogan"
+        ]
+      },
+      "recursosGraficos": {
+        "activo": true,
+        "texto": "Describe los elementos complementarios del universo visual.",
+        "imagenes": [
+          "Sistema gráfico 01",
+          "Sistema gráfico 02"
+        ]
+      }
     }
   ],
-  "cierre": "Gracias por confiar en nosotros."
+  "cierre": "Gracias por confiar en nosotros.",
+  "modo": "propuestas"
 };

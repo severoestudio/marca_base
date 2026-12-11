@@ -14,3 +14,9 @@
 .visual-section.brand-reveal .gallery button:focus-visible{outline-color:var(--accent)}
 
 .studio-instagram{text-transform:none;letter-spacing:.08em}.studio-instagram:hover,.studio-instagram:focus-visible{text-decoration:underline;text-underline-offset:3px}
+
+.ui-icon{display:inline-block;width:1em;height:1em;vertical-align:-.12em;flex:none;pointer-events:none}.round .ui-icon,.zoom-icon .ui-icon,.stepper .ui-icon{width:18px;height:18px}.stepper button{display:grid;place-items:center}.top-actions .ui-icon{width:15px;height:15px}.close-lightbox .ui-icon{width:24px;height:24px}
+
+.optional-module .module-phrase{font-size:clamp(42px,8vw,112px);line-height:.98;font-weight:800;letter-spacing:-.06em;max-width:19ch;white-space:pre-line;overflow-wrap:anywhere;margin:18px 0 32px}.optional-module .module-text{white-space:pre-line;margin:0 0 24px;max-width:60ch}.optional-module .optional-grid{margin-top:28px}.optional-module .optional-grid figure:only-child{grid-column:1/-1}.optional-module .optional-grid img{aspect-ratio:16/9;object-fit:contain;background:#f2f2f2}
+
+.delivery{margin:12px 0 24px;display:grid;justify-items:start;gap:12px}.delivery p{margin:0;color:#ccc;max-width:45ch}.closing .delivery-button{background:#fff;color:#000;border-radius:99px;padding:14px 22px;font-size:clamp(14px,2vw,18px);display:inline-flex;align-items:center;gap:14px;text-decoration:none;border:1px solid #fff;max-width:100%}.closing .delivery-button:hover{background:#ddd;color:#000}.delivery-button svg{width:18px;height:18px}
