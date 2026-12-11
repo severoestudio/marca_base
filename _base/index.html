@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex, nofollow">
+<title>Severo Present — Identidad de marca</title>
+<link rel="stylesheet" href="estilos.css">
+<script defer src="proyecto.js"></script><script defer src="presentacion.js"></script>
+</head>
+<body>
+<a class="skip" href="#inicio">Ir al contenido</a>
+<div id="progress" aria-hidden="true"></div>
+<header class="topbar">
+<a class="wordmark" href="#inicio" aria-label="Severo, inicio"><img data-studio-logo src="assets/estudio/severo.svg" alt="Severo Estudio"></a>
+<span class="top-client" id="top-client"></span>
+<div class="top-actions"><button class="subtle" id="menu-toggle" aria-expanded="false" aria-controls="chapter-menu">Índice <span>☰</span></button><button class="present-button" id="present-toggle" aria-pressed="false">Presentar <span>↗</span></button></div>
+</header>
+<nav id="chapter-menu" class="chapter-menu" aria-label="Índice de capítulos" hidden></nav>
+<aside class="rail" id="rail" aria-label="Navegación por capítulos"></aside>
+<main id="main"></main>
+<footer class="bottom-bar"><span id="current-label">00 / Inicio</span><div class="stepper"><button id="previous" aria-label="Anterior">↑</button><span id="page-number">01 / 01</span><button id="next" aria-label="Siguiente">↓</button></div><span class="keyboard-hint">↑ ↓ para navegar</span></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="lightbox"><button class="close-lightbox" aria-label="Cerrar imagen">×</button><img alt="" id="lightbox-img"><p id="lightbox-caption"></p></dialog>
+<noscript><p>Activa JavaScript para visualizar la presentación.</p></noscript>
+</body></html>
